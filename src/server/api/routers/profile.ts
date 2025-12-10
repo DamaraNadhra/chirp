@@ -23,6 +23,7 @@ export const profileRouter = createTRPCRouter({
         username: [input.username],
       });
       const user = users.data[0];
+      const superman = 'asdlkjajsdlkasda'
       if (!user) {
         throw new TRPCError({
           code: "INTERNAL_SERVER_ERROR",
