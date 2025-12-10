@@ -29,7 +29,8 @@ export const profileRouter = createTRPCRouter({
           message: "User not found",
         });
       }
-
+      const superman = 'asdlkjajsdlkasda'
+      const batman = 'asdlkjajsdlkasda'
       return filterUserForClient(user);
     }),
   changeDescription: privateProcedure
